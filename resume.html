@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etan Alan Kouakou — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1a1f26;
+      --muted: #5a6570;
+      --rule: #d4d9de;
+      --accent: #0e4d5c;
+      --paper: #faf9f7;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: Letter;
+      margin: 0.5in 0.55in;
+    }
+
+    html, body {
+      background: #e8e6e1;
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      font-size: 9.75pt;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 8.5in;
+      margin: 24px auto;
+      padding: 0.5in 0.55in;
+      background:
+        linear-gradient(165deg, rgba(14, 77, 92, 0.045) 0%, transparent 40%),
+        linear-gradient(180deg, var(--white) 0%, var(--paper) 100%);
+      box-shadow: 0 12px 40px rgba(26, 31, 38, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent), #1a7a8c 55%, #c4a35a);
+    }
+
+    header {
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 12px;
+    }
+
+    .name {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 28pt;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.05;
+    }
+
+    .tagline {
+      margin-top: 4px;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 9pt;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .contact {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 8.75pt;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+    }
+
+    .contact a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .contact span::before {
+      content: "·";
+      margin-right: 12px;
+      color: #b0b7be;
+    }
+
+    .contact span:first-child::before {
+      content: none;
+      margin: 0;
+    }
+
+    section {
+      margin-bottom: 11px;
+    }
+
+    .section-title {
+      font-size: 8.75pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    .summary {
+      color: var(--ink);
+      font-size: 9.75pt;
+    }
+
+    .item {
+      margin-bottom: 8px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 10pt;
+    }
+
+    .item-org {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .item-meta {
+      color: var(--muted);
+      font-size: 8.5pt;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .item-sub {
+      color: var(--muted);
+      font-size: 9pt;
+      margin-top: 1px;
+      font-style: italic;
+    }
+
+    ul {
+      margin: 3px 0 0 1.05em;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .skill {
+      border: 1px solid var(--rule);
+      background: rgba(14, 77, 92, 0.04);
+      padding: 3px 8px;
+      font-size: 8.5pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    @media print {
+      html, body {
+        background: white;
+        margin: 0;
+      }
+
+      .page {
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        width: auto;
+        min-height: 0;
+        background: white;
+      }
+
+      .page::before {
+        display: none;
+      }
+
+      header {
+        border-top: 4px solid var(--accent);
+        padding-top: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1 class="name">Etan Alan Kouakou</h1>
+      <p class="tagline">Mathematics &amp; Computer Science · University of Toronto</p>
+      <p class="contact">
+        <span>Toronto, ON</span>
+        <span><a href="mailto:etankouakou6@gmail.com">etankouakou6@gmail.com</a></span>
+        <span><a href="tel:+16477743821">(647) 774-3821</a></span>
+      </p>
+    </header>
+
+    <section>
+      <h2 class="section-title">Profile</h2>
+      <p class="summary">
+        First-year Mathematics and Computer Science student at the University of Toronto and IB Diploma graduate.
+        Built and delivered the production website and e-commerce storefront for Neptune &amp; Co as an independent consultant — on time, fully functional, and certified by the client.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <p class="item-title">University of Toronto</p>
+          <p class="item-meta">Toronto, ON · 2026 – Present</p>
+        </div>
+        <p class="item-sub">Honours BSc — Mathematics &amp; Computer Science · First Year</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <p class="item-title">International Baccalaureate (IB) Diploma</p>
+          <p class="item-meta">Graduated</p>
+        </div>
+        <p class="item-sub">IB High School graduate</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Experience</h2>
+      <div class="item">
+        <div class="item-head">
+          <p class="item-title">Web Development Consultant</p>
+          <p class="item-meta">May – Sep 2026 · 5 months</p>
+        </div>
+        <p class="item-org">Neptune &amp; Co · Abidjan, Côte d’Ivoire</p>
+        <p class="item-sub">Attestation de bonne exécution — Yao Kouassi Guillaume, Directeur Général</p>
+        <ul>
+          <li>Designed and built the company website and e-commerce storefront at <strong>neptune-co.ci</strong> end to end.</li>
+          <li>Delivered a bilingual brand showcase for product lines (appareillages, luminaires, sanitaires, robinetteries).</li>
+          <li>Shipped a functional, client-approved site on schedule; formally certified as delivered to specification (19 Nov 2026).</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2 class="section-title">Projects</h2>
+        <div class="item">
+          <div class="item-head">
+            <p class="item-title">Neptune &amp; Co Website</p>
+            <p class="item-meta">neptune-co.ci</p>
+          </div>
+          <p class="item-sub">First major project — live production site</p>
+          <ul>
+            <li>End-to-end build of a luxury-home brand’s online presence: homepage, product universes, testimonials, and contact.</li>
+            <li>Structured content and visuals for a polished storefront experience supporting brand discovery and e-commerce.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <p class="item-title">Code with Etan</p>
+            <p class="item-meta">Personal</p>
+          </div>
+          <p class="item-sub">Beginner Python learning site</p>
+          <ul>
+            <li>Educational HTML/CSS site teaching Python basics (variables, loops, type casting) for absolute beginners.</li>
+          </ul>
+        </div>
+      </section>
+
+      <div>
+        <section>
+          <h2 class="section-title">Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Web Design</span>
+            <span class="skill">E-commerce UX</span>
+            <span class="skill">Python</span>
+            <span class="skill">Client Delivery</span>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Languages</h2>
+          <ul>
+            <li><strong>French</strong> — fluent / native</li>
+            <li><strong>English</strong> — fluent</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="section-title">Recognition</h2>
+          <ul>
+            <li>Certificate of successful completion for Neptune &amp; Co website delivery (Attestation de bonne exécution), Nov 2026</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </article>
+</body>
+</html>
